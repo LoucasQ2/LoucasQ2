@@ -61,5 +61,7 @@ accès distant Tailscale et services exposés via Cloudflare.
 
 ## 📫 Contact
 
-Le plus simple : ouvrir une *issue* ou me suivre ici sur GitHub.
-<br>*Easiest way to reach me: open an issue or follow me here on GitHub.*
+[![Courriel](https://img.shields.io/badge/viens.louc@hotmail.com-0078D4?style=flat-square&logo=maildotru&logoColor=white)](mailto:viens.louc@hotmail.com)
+
+Écris-moi par courriel, ou suis-moi ici sur GitHub.
+<br>*Reach me by email, or follow me here on GitHub.*
