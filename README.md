@@ -4,7 +4,7 @@
 extensions de navigateur, assistants IA qui tournent en local, et un **homelab Proxmox**
 que j'administre moi-même.
 
-> 🇬🇧 **In English** — Computer science student (CEGEP, Québec). I build practical tools:
+> **In English** — Computer science student (CEGEP, Québec). I build practical tools:
 > browser extensions, local AI assistants, and a self-hosted **Proxmox homelab** I run myself.
 
 ---
