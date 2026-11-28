@@ -52,26 +52,10 @@ Extension Opera GX / Chromium qui pousse le volume des vidéos **jusqu'à 600 %*
 <br>*Browser extension that boosts video volume up to 600%, with EQ, compressor and per-site settings.*
 <br>`JavaScript` · `Web Audio API` · `Manifest V3`
 
-### 🤖 Assistant IA local hybride *(projet de cours / course project)*
-Assistant pour administrateur d'infrastructure : répond d'abord avec la documentation interne (RAG),
-cherche sur le Web seulement au besoin, cite toujours ses sources, et inclut un système d'évaluation de ses réponses.
-<br>*Local AI assistant combining document RAG and web search, with source citations and an evaluation system.*
-<br>`Python` · `Ollama` · `ChromaDB` · `Docker`
-
 ### 🏠 Homelab Proxmox
 Infrastructure auto-hébergée documentée : virtualisation Proxmox, conteneurs LXC, stockage TrueNAS,
 accès distant Tailscale et services exposés via Cloudflare.
 <br>*Self-hosted, fully documented Proxmox infrastructure (LXC, TrueNAS, Tailscale, Cloudflare).*
-
-### 🎮 Steam → CouchDB *(projet de cours / course project)*
-Collecte de données Steam sur le Web, nettoyage (CSV → JSON) et exploitation dans CouchDB.
-<br>*Web data collection from Steam, cleaned and loaded into CouchDB.*
-<br>`Python` · `CouchDB` · `Vue.js`
-
-### 📏 Convertisseur impérial ↔ métrique
-Application web full-stack : API REST de conversion avec historique et favoris.
-<br>*Full-stack unit converter with a REST API, history and favorites.*
-<br>`TypeScript` · `Express` · `React`
 
 ---
 
